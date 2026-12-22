@@ -1,6 +1,6 @@
 # Kalender Atelier Miereveld
 
-_Laatst bijgewerkt: 2026-12-21 16:07 UTC — bron: Proton Calendar (alleen-lezen share-link; reserveringen staan er volledig in)_
+_Laatst bijgewerkt: 2026-12-22 11:40 UTC — bron: Proton Calendar (alleen-lezen share-link; reserveringen staan er volledig in)_
 
 ## december 2026
 
